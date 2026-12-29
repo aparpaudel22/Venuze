@@ -1,0 +1,18 @@
+# Dependencies & build output
+node_modules/
+dist/
+.vite/
+
+# Secrets & environment variables
+.env
+.env.*
+!.env.example
+
+# Runtime data & user uploads (passwords, tickets, large videos/images)
+data/venuze_store.json
+data/uploads/
+
+# OS & logs
+.DS_Store
+*.log
+npm-debug.log*
